@@ -1,10 +1,10 @@
 {
   "source": "pstack/",
-  "upstreamVersion": "0.15.50",
-  "version": "0.15.50-pstack.4.1",
-  "contentDigest": "8235aafa7f1b65d2f81131d4d7a542b32051a85a10695d4a7a7cfab27b335a76",
+  "upstreamVersion": "0.15.51",
+  "version": "0.15.51-pstack.5.1",
+  "contentDigest": "d5054115a93842310bdcb897dc20eda2f530ffed3bc6263e6eaf3de0f5d45c12",
   "harness": "antigravity",
-  "sourceDigest": "df6402950f6be83d4e6e3f192488653d31ed15f477a8f84c0b3a65c697d6d928",
+  "sourceDigest": "deb4036670f5ba41d25f2822435e057cdad12018f527d9b01adaa259a0f1c501",
   "adapterDigest": "34c27014acba1a0f414bd5872d9c331f49735a11d91b06a6f5525a100d183e7e",
   "kitSkills": [
     "deslop",
@@ -12,6 +12,6 @@
     "control-ui"
   ],
   "repository": "RengarLee/plugins",
-  "sourceCommit": "dfaec0a2c0aa02adb30834af2b70ce6eaf08876e",
-  "releaseId": "4.1"
+  "sourceCommit": "95a09d492f86bb5d81a160d898d372f5210e53bb",
+  "releaseId": "5.1"
 }
